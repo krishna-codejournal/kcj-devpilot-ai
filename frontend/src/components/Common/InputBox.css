@@ -1,0 +1,73 @@
+.input-box-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 0;
+  background: transparent;
+  border-radius: 24px;
+  border: 1px solid #d1d5db;
+  padding-right: 8px;
+  transition: all 0.2s ease;
+}
+
+.input-box-container:focus-within {
+  border-color: #9ca3af;
+  box-shadow: 0 0 0 3px rgba(156, 163, 175, 0.1);
+}
+
+.input-textarea-compact {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  resize: none;
+  outline: none;
+  color: #333;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.input-textarea-compact::placeholder {
+  color: #9ca3af;
+}
+
+.input-textarea-compact:disabled {
+  color: #d1d5db;
+  cursor: not-allowed;
+}
+
+.send-btn-compact {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #10a37f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 300;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.send-btn-compact:hover:not(:disabled) {
+  background: #0d8c6f;
+  transform: scale(1.05);
+}
+
+.send-btn-compact:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.send-btn-compact:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+  opacity: 0.5;
+}

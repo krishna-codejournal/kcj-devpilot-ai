@@ -1,0 +1,27 @@
+
+[project]
+name = "devpilot-ai-backend"
+version = "0.1.0"
+description = "FastAPI backend for DevPilot AI platform"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pandas",
+    "chromadb",
+    "sentence-transformers",
+    "sqlparse",
+    "python-multipart"
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "black",
+    "isort",
+    "mypy"
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
